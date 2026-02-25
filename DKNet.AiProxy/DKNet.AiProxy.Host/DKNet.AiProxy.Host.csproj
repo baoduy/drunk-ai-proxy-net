@@ -1,0 +1,20 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UserSecretsId>41c40522-05dc-43be-b888-c2a3a9f738d2</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\DKNet.AiProxy\DKNet.AiProxy.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Aspire.Hosting.Redis" Version="13.1.1" />
+      <PackageReference Include="DKNet.Svc.Encryption" Version="10.0.20" />
+    </ItemGroup>
+
+</Project>

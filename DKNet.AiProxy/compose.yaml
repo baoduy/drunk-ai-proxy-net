@@ -1,0 +1,7 @@
+﻿services:
+  dknet.aiproxy:
+    image: dknet.aiproxy
+    build:
+      context: .
+      dockerfile: DKNet.AiProxy/Dockerfile
+

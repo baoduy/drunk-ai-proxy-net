@@ -1,0 +1,6 @@
+@DKNet.AiProxy_HostAddress = http://localhost:5269
+
+GET {{DKNet.AiProxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
